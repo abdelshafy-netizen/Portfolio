@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mahmoud Alaa — Creative Media &amp; Advertising Specialist</title>
+<meta name="description" content="Mahmoud Alaa — 2D/3D graphic designer and advertising specialist. Carousel ads, 3D icon systems, and automotive campaign visuals." />
+
+<!-- Fonts: Anton (poster-condensed display), Plus Jakarta Sans (body), JetBrains Mono (data/labels) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ SCROLL PROGRESS BAR ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__logo" aria-label="Back to top">
+    <span class="nav__badge">MA</span>
+    <span class="nav__logotype">MAHMOUD<small>ALAA</small></span>
+  </a>
+
+  <nav class="nav__links" id="navLinks">
+    <a href="#about" data-nav>About</a>
+    <a href="#skills" data-nav>Toolkit</a>
+    <a href="#work" data-nav>Work</a>
+    <a href="#journey" data-nav>Journey</a>
+    <a href="#contact" data-nav class="nav__cta">Say Hello</a>
+  </nav>
+
+  <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--a"></div>
+      <div class="hero__glow hero__glow--b"></div>
+    </div>
+
+    <div class="hero__inner">
+
+      <p class="hero__kicker" data-reveal>MAHMOUD ALAA — MENOFIA, EGYPT</p>
+
+      <h1 class="hero__headline" data-reveal>
+        <span class="line">DESIGN THAT</span>
+        <span class="line hero__headline--accent">STOPS THE SCROLL.</span>
+      </h1>
+
+      <p class="hero__tagline" data-reveal>
+        Creative Media &amp; Advertising Specialist crafting 2D/3D visuals — from carousel ads
+        to automotive identity work — for brands in Egypt and beyond.
+      </p>
+
+      <div class="hero__cta-row" data-reveal>
+        <a href="#work" class="btn btn--solid">
+          <span>Explore My Work</span>
+          <svg viewBox="0 0 24 24" class="btn__icon"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+        </a>
+        <a href="assets/Mahmoud_Alaa_CV.pdf" class="btn btn--ghost" download>
+          <span>Download CV</span>
+          <svg viewBox="0 0 24 24" class="btn__icon"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        </a>
+      </div>
+
+      <!-- Signature visual: speedometer-style emblem badge in place of a portrait photo -->
+      <div class="hero__emblem" aria-hidden="true">
+        <div class="emblem">
+          <svg class="emblem__ring" viewBox="0 0 240 240">
+            <circle cx="120" cy="120" r="112" class="emblem__track" />
+            <circle cx="120" cy="120" r="112" class="emblem__fill" />
+          </svg>
+          <div class="emblem__ticks"></div>
+          <div class="emblem__core">
+            <img src="assets/profile.jpg" alt="Mahmoud Alaa" class="emblem__photo">
+          </div>
+        </div>
+
+        <!-- floating orbit icons representing interests from the CV -->
+        <div class="orbit orbit--1" title="Photography"><svg viewBox="0 0 24 24"><path d="M4 8h2l1.5-2h9L18 8h2a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+        <div class="orbit orbit--2" title="3D Icon Design"><svg viewBox="0 0 24 24"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z"/><path d="M12 2v18M4 6.5l8 4.5 8-4.5"/></svg></div>
+        <div class="orbit orbit--3" title="Carousel posts"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="2.4"/><circle cx="19" cy="12" r="1.6"/></svg></div>
+        <div class="orbit orbit--4" title="Brand identity / pen tool"><svg viewBox="0 0 24 24"><path d="M3 21l4-1 12-12-3-3L4 17z"/><path d="M14 6l3 3"/></svg></div>
+        <div class="orbit orbit--5" title="Automotive focus"><svg viewBox="0 0 24 24"><path d="M3 13l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5"/><rect x="2" y="13" width="20" height="6" rx="2"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to next section">
+      <span>SCROLL</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- ============ 2. ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">01 / WHO I AM</p>
+      <h2 class="section-title">Frame by frame,<br>I build the look of a brand.</h2>
+    </div>
+
+    <div class="about__grid">
+      <p class="about__lead" data-reveal>
+        I'm a creative media and advertising specialist based in Menofia, Egypt, currently completing
+        a degree in <strong>Media &amp; Advertising</strong> at Benha University. My work lives between
+        2D and 3D — carousel posts, icon systems, and campaign visuals — with a focus on
+        <strong>premium automotive brands</strong>. Every project starts the same way: understand the
+        brand, then build something people stop scrolling for.
+      </p>
+
+      <div class="about__chips" data-reveal>
+        <span class="chip">2D &amp; 3D Design</span>
+        <span class="chip">Automotive Campaigns</span>
+        <span class="chip">Carousel &amp; Poster Craft</span>
+        <span class="chip">Professional Photography</span>
+      </div>
+
+      <div class="about__langs" data-reveal>
+        <span class="about__langs-label">Languages</span>
+        <span class="lang-tag">Arabic <em>Native</em></span>
+        <span class="lang-tag">English <em>Intermediate</em></span>
+        <span class="lang-tag">Italian <em>Beginner</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. SKILLS / TOOLKIT ============ -->
+  <section class="skills" id="skills">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">02 / TOOLKIT</p>
+      <h2 class="section-title">Built for premium,<br>built for speed.</h2>
+    </div>
+
+    <div class="skills__grid">
+
+      <article class="skill-card" data-reveal>
+        <header class="skill-card__head">
+          <svg class="skill-card__icon" viewBox="0 0 24 24"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z"/><path d="M12 2v18M4 6.5l8 4.5 8-4.5"/></svg>
+          <h3>Design</h3>
+        </header>
+        <ul class="bars">
+          <li class="bar" data-level="92"><span class="bar__label">2D &amp; 3D Graphic Design</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="90"><span class="bar__label">Carousel &amp; Poster Design</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="88"><span class="bar__label">Print &amp; Digital Advertising</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="85"><span class="bar__label">Visual Composition</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+        </ul>
+      </article>
+
+      <article class="skill-card" data-reveal>
+        <header class="skill-card__head">
+          <svg class="skill-card__icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          <h3>Software</h3>
+        </header>
+        <ul class="bars">
+          <li class="bar" data-level="90"><span class="bar__label">Adobe Photoshop</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="85"><span class="bar__label">Adobe Illustrator</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="70"><span class="bar__label">Adobe After Effects</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+        </ul>
+      </article>
+
+      <article class="skill-card" data-reveal>
+        <header class="skill-card__head">
+          <svg class="skill-card__icon" viewBox="0 0 24 24"><path d="M4 8h2l1.5-2h9L18 8h2a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
+          <h3>Photography</h3>
+        </header>
+        <ul class="bars">
+          <li class="bar" data-level="75"><span class="bar__label">Professional Photography</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+          <li class="bar" data-level="72"><span class="bar__label">Nikon Camera Equipment</span><span class="bar__track"><span class="bar__fill"></span></span></li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 4. WORK (signature carousel) ============ -->
+  <section class="work" id="work">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">03 / FEATURED WORK</p>
+      <h2 class="section-title">Swipe through —<br>the way it was made to be seen.</h2>
+    </div>
+
+    <div class="carousel" data-reveal>
+      <div class="carousel__track" id="carouselTrack">
+
+        <article class="work-card">
+          <span class="work-card__tag">Automotive · Social</span>
+          <h3>BMW Carousel Campaign</h3>
+          <p>A multi-slide Instagram carousel system built to carry premium automotive storytelling
+            slide by slide, designed to maximize swipe-through engagement.</p>
+          <div class="work-card__stack">
+            <span>Photoshop</span><span>Illustrator</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <span class="work-card__tag">3D · Iconography</span>
+          <h3>3D Icon System</h3>
+          <p>A set of 3D icons designed to strengthen visual identity across digital touchpoints —
+            balancing brand consistency with depth and dimension.</p>
+          <div class="work-card__stack">
+            <span>Illustrator</span><span>After Effects</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <span class="work-card__tag">Internship · Concept</span>
+          <h3>Creativa Campaign Concepts</h3>
+          <p>Advertising concepts and visual materials developed under the guidance of advertising
+            specialists, built to meet real market campaign requirements.</p>
+          <div class="work-card__stack">
+            <span>Photoshop</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="carousel__controls">
+        <button class="carousel__btn" id="prevBtn" aria-label="Previous">
+          <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+        <div class="carousel__dots" id="carouselDots"></div>
+        <button class="carousel__btn" id="nextBtn" aria-label="Next">
+          <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. JOURNEY (Experience + Education timeline) ============ -->
+  <section class="journey" id="journey">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">04 / JOURNEY</p>
+      <h2 class="section-title">The road so far.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__line" aria-hidden="true"></div>
+
+      <article class="tl-item" data-reveal>
+        <div class="tl-item__node">
+          <svg viewBox="0 0 24 24"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z"/></svg>
+        </div>
+        <div class="tl-item__card">
+          <span class="tl-item__date">2025 — Present</span>
+          <h3>Freelance Graphic Designer</h3>
+          <p class="tl-item__org">Freelance / Digital Platforms</p>
+          <ul>
+            <li>Design and produce integrated visual advertising materials — digital and print — aligned with client branding and marketing strategy.</li>
+            <li>Create 3D icons and professional carousel post designs to increase social engagement, with a focus on the automotive sector (e.g., BMW).</li>
+            <li>Apply advanced visual composition and photo-editing techniques for high-quality advertising output.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="tl-item" data-reveal>
+        <div class="tl-item__node">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </div>
+        <div class="tl-item__card">
+          <span class="tl-item__date">June 2025</span>
+          <h3>Graphic Design Intern</h3>
+          <p class="tl-item__org">Creativa</p>
+          <ul>
+            <li>Contributed to developing creative advertising concepts and digital visual materials under the supervision of advertising specialists.</li>
+            <li>Gained hands-on experience applying professional design standards to real market campaign requirements.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="tl-item" data-reveal>
+        <div class="tl-item__node">
+          <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M5 10v6c3 2 11 2 14 0v-6"/></svg>
+        </div>
+        <div class="tl-item__card">
+          <span class="tl-item__date">Sep 2025 — 2030 (Expected)</span>
+          <h3>Bachelor of Media and Advertising</h3>
+          <p class="tl-item__org">Benha University, Egypt</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 6. FINAL CTA ============ -->
+  <section class="cta-final" id="contact">
+    <div class="cta-final__panel" data-reveal>
+      <p class="eyebrow eyebrow--light">05 / LET'S TALK</p>
+      <h2>Let's build something<br>that turns heads.</h2>
+      <p class="cta-final__sub">
+        Have a brand, a campaign, or a carousel that needs to move?
+        I'm open to freelance projects and collaborations.
+      </p>
+      <a href="mailto:abdelshafyhoda@gmail.com" class="btn btn--solid btn--lg">
+        <span>Start a Conversation</span>
+        <svg viewBox="0 0 24 24" class="btn__icon"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__top">
+    <a href="#hero" class="footer__logo"><span class="nav__badge">MA</span> MAHMOUD ALAA</a>
+
+    <div class="footer__contacts">
+      <a href="mailto:abdelshafyhoda@gmail.com">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
+        abdelshafyhoda@gmail.com
+      </a>
+      <a href="tel:+201271533416">
+        <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 015 6a2 2 0 012-2z"/></svg>
+        +20 127 153 3416
+      </a>
+      <a href="https://www.linkedin.com/in/mahmoud-alaa-591670380/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 014 0V17M11 12.5V17"/></svg>
+        LinkedIn
+      </a>
+    </div>
+
+    <a href="assets/Mahmoud_Alaa_CV.pdf" class="btn btn--ghost btn--sm" download>
+      <span>Download CV</span>
+    </a>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Mahmoud Alaa. Built for the swipe.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
